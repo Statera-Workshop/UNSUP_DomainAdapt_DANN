@@ -1,0 +1,17 @@
+{
+ "name": "ua_dann",
+ "group": "UNSUP_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, target accuracy above the source-only model",
+ "metric": "target test accuracy",
+ "value": 0.8215,
+ "chance": 0.0421,
+ "first10_loss": 1.04874,
+ "last10_loss": 0.20529,
+ "gpu_h": 0.038,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 08:29",
+ "notes": "source 26716 labelled crops, target 26716 unlabelled corrupted crops, test 6699; 3000 steps, source-only reference trained with the same budget; seed 777"
+}
